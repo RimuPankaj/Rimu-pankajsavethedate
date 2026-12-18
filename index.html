@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimu & Pankaj | Save the Date</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg, #f9e1e7, #fff3e6, #f6d6df);
+  color: #702d45;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  padding: 35px 18px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.subtitle {
+  letter-spacing: 5px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(38px, 8vw, 65px);
+  margin: 12px 0;
+  font-style: italic;
+}
+
+.names {
+  font-size: clamp(24px, 5vw, 36px);
+  margin: 10px;
+  color: #a34462;
+}
+
+.image-frame {
+  width: min(90%, 420px);
+  margin: 25px auto;
+  border: 5px solid #fff8f0;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px #9b526044;
+  animation: float 4s ease-in-out infinite;
+}
+
+.image-frame img {
+  width: 100%;
+  display: block;
+}
+
+.date {
+  font-size: clamp(28px, 6vw, 45px);
+  font-weight: bold;
+  margin-top: 18px;
+}
+
+.year {
+  font-size: 22px;
+  letter-spacing: 8px;
+  margin-top: 8px;
+}
+
+.message {
+  font-size: 17px;
+  margin-top: 20px;
+  line-height: 1.7;
+}
+
+button {
+  margin-top: 25px;
+  background: #a34462;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 28px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.heart {
+  position: fixed;
+  bottom: -20px;
+  animation: rise 8s linear infinite;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.reveal {
+  animation: reveal 2s ease-in-out;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="subtitle">Two hearts • One crazy love story</div>
+
+  <h1>Save the Date</h1>
+
+  <div class="names">Rimu ♡ Pankaj</div>
+
+  <div class="image-frame">
+    <img
+      src="WhatsApp%20Image%202026-12-18%20at%203.32.07%20PM.jpeg"
+      alt="Our animated couple illustration">
+  </div>
+
+  <div class="message">
+    404: Single life not found! 😂<br>
+    A lifetime subscription to love, laughter & chaos begins.
+  </div>
+
+  <div class="date reveal">
+    09 & 10
+  </div>
+
+  <div class="year">MARCH • 2027</div>
+
+  <div class="message">
+    We're getting married! 💍<br>
+    Get ready for the drama, dance & baraat.<br>
+    Your presence is our present.
+  </div>
+
+  <button onclick="alert('YAY! We cannot wait to celebrate with you! ❤️')">
+    We're Getting Married! 💌
+  </button>
+
+</div>
+
+<script>
+for (let i = 0; i < 18; i++) {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = ["♥️", "♡", "✨", "💗"][i % 4];
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (5 + Math.random() * 6) + "s";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
